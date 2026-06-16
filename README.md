@@ -31,6 +31,8 @@ O principal desafio desta etapa foi projetar, treinar e avaliar modelos de Redes
 
 Nesta fase do projeto, o pipeline técnico e os artefatos de entrega foram divididos conforme as diretrizes de reprodutibilidade e governança em saúde digital:
 
+O Dataset de imagens selecionado foi o mesmo da Fase 1 o ECG Images Dataset, disponível em:  https://www.kaggle.com/datasets/jayaprakashpondy/ecgimages/data
+
 Dataset Clínico Processado: Base de dados composta por eletrocardiogramas contendo exames de 4 classes:
 
   - Normal Person ECG Images (Normalidade)
@@ -116,9 +118,9 @@ O repositório está organizado de forma clara e padronizada seguindo boas prát
 ├── dataset/                 # Diretório estruturado de treino, teste e classes (imagens locais)
 │   ├── train/
 │   └── test/
-├── notebooks/               # Código-fonte principal em formato Jupyter Notebook (.ipynb)
+├── src/               # Código-fonte principal em formato Jupyter Notebook (.ipynb)
 │   └── CardioIA_Preprocessamento.ipynb
-├── reports/                 # PDF consolidado do Relatório Técnico
+├── document/                 # PDF consolidado do Relatório Técnico
 │   └── Relatorio_Tecnico_CardioIA_Fase4.pdf
 ├── requirements.txt         # Arquivo de dependências necessárias para a reprodução do ambiente
 └── README.md                # Este documento de documentação geral
